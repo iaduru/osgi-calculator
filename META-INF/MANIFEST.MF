@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Calculator
+Bundle-SymbolicName: dev.iaduru
+Bundle-Version: 1.0.0
+Bundle-Activator: dev.iaduru.Activator
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Export-Package: dev.iaduru.converter,dev.iaduru.calculator
+Import-Package: org.osgi.framework;version="1.3.0"
